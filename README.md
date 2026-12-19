@@ -17,7 +17,7 @@
       <br><br>
       <strong>Lyrics Plus</strong><br>
       让歌词出现在 Mac 的每一个角落<br>
-      <code>Rust</code> <code>Tauri</code> <code>React</code>
+      <code>Rust</code> <code>Tauri</code>
       <br><br>
       <a href="https://github.com/afeibukaixin/Lyrics-Plus">源码</a> · <a href="https://github.com/afeibukaixin/Lyrics-Plus/releases/latest">下载最新版</a>
     </td>
